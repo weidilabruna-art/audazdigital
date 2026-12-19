@@ -3245,17 +3245,42 @@ pointer-events: none;
         to top,
         transparent 0%,
         black 18%,
-        black 82%,
+        black 90%,
         transparent 100%
     );
     mask-image: linear-gradient(
         to bottom,
         transparent 0%,
-        black 18%,
+        black 10%,
         black 82%,
         transparent 100%
     );
-    
+}
+@media(max-width: 1024px) {
+  .elementor-872 .elementor-element.elementor-element-34fc501 {
+    -webkit-mask-image: linear-gradient(to top, transparent 0%, black 18%, black 100%);
+    mask-image: linear-gradient(to bottom, black 0%, black 82%, transparent 100%);
+  }
+}
+.elementor-872 .elementor-element.elementor-element-qs34fc5 {
+    position: absolute;
+    top: 122px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    max-width: none;
+    z-index: 20;
+}
+@media(max-width: 1024px) {
+  .elementor-872 .elementor-element.elementor-element-qs34fc5 {
+    top: 44px;
+  }
+}
+@media(max-width: 767px) {
+  .elementor-872 .elementor-element.elementor-element-qs34fc5 {
+    top: 0px;
+    transform: translateX(-50%) scale(0.84);
+  }
 }/* End custom CSS */
 /* Start custom CSS for html, class: .elementor-element-8c42d70 */.elementor-872 .elementor-element.elementor-element-8c42d70{
     display: none;
@@ -5055,5 +5080,3 @@ color: transparent;
 .elementor-872 img[src*="logo-vidro-copy"]{filter:grayscale(1) contrast(1.08) brightness(1.05);}
 .elementor-872 img[src*="light-copy"]{filter:grayscale(1) brightness(1.15);}
 .elementor-872 img[src*="logo-audax"]{height:auto;}
-.elementor-872 .elementor-element.elementor-element-1f24b72 .premium-stack-role{padding-top:108px;}
-@media(max-width:767px){.elementor-872 .elementor-element.elementor-element-1f24b72 .premium-stack-role{padding-top:90px;}}
