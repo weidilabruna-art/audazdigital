@@ -5271,3 +5271,5 @@ color: transparent;
 .elementor-872 img[src*="logo-vidro-copy"]{filter:grayscale(1) contrast(1.08) brightness(1.05);}
 .elementor-872 img[src*="light-copy"]{filter:grayscale(1) brightness(1.15);}
 .elementor-872 img[src*="logo.webp"],.elementor-872 img[src*="logo-300x54.webp"],.elementor-872 img[src*="logo-768x139.webp"],.elementor-872 img[src*="logo-1024x186.webp"]{filter:grayscale(1) contrast(1.12) brightness(1.32);}
+.elementor-872 .elementor-element.elementor-element-1f24b72 .premium-stack-role{padding-top:108px;}
+@media(max-width:767px){.elementor-872 .elementor-element.elementor-element-1f24b72 .premium-stack-role{padding-top:90px;}}
