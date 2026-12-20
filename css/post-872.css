@@ -5112,7 +5112,9 @@ color: transparent;
 }
 
 .elementor-872 .elementor-element.elementor-element-qs34fc5 {
-	top: 12px;
+	top: 44px;
+	transform: scale(1.15);
+	transform-origin: center top;
 }
 
 @media (max-width: 1024px) {
@@ -5138,7 +5140,9 @@ color: transparent;
 		--padding-bottom: 36px;
 	}
 	.elementor-872 .elementor-element.elementor-element-qs34fc5 {
-		top: 8px;
+		top: 36px;
+		transform: scale(1.12);
+		transform-origin: center top;
 	}
 }
 
@@ -5165,6 +5169,8 @@ color: transparent;
 		--padding-bottom: 32px;
 	}
 	.elementor-872 .elementor-element.elementor-element-qs34fc5 {
-		top: 0px;
+		top: 28px;
+		transform: scale(1.1);
+		transform-origin: center top;
 	}
 }
