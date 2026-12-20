@@ -25,7 +25,6 @@ async function notificarPorEmail(lead) {
     <p><b>Nome:</b> ${lead.nome}</p>
     <p><b>WhatsApp:</b> ${lead.whatsapp}</p>
     <p><b>E-mail:</b> ${lead.email}</p>
-    <p><b>Nicho / Profissão:</b> ${lead.nicho || '—'}</p>
     <p><b>Instagram:</b> ${lead.instagram || '—'}</p>
     <p><b>Faturamento médio:</b> ${lead.faturamento || '—'}</p>
     <p><b>Origem:</b> ${lead.origem || lead.utm_source || 'Direto'}</p>
