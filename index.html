@@ -2242,6 +2242,16 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             form.reset();
             if (btnText) btnText.textContent = 'Aplicação enviada!';
+            let msg = form.querySelector('.audax-form-success');
+            if (!msg) {
+                msg = document.createElement('p');
+                msg.className = 'audax-form-success';
+                msg.style.cssText = 'margin:14px 0 0 0;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.06);color:#f2f2f2;font-size:14px;line-height:1.45;text-align:center;width:100%;box-sizing:border-box;';
+                const submitWrap = btn ? (btn.closest('.elementor-field-group') || btn.parentNode) : form;
+                submitWrap.insertAdjacentElement('afterend', msg);
+            }
+            msg.textContent = 'Recebemos sua aplicação, em poucos minutos nossa equipe entrará em contato com você.';
+            msg.style.display = 'block';
             setTimeout(() => {
                 if (btnText) btnText.textContent = originalText;
                 if (btn) btn.disabled = false;
