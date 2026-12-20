@@ -5109,12 +5109,9 @@ color: transparent;
 	--margin-top: 0px;
 	--padding-top: 28px;
 	--padding-bottom: 40px;
-}
-
-.elementor-872 .elementor-element.elementor-element-qs34fc5 {
-	top: 44px;
-	transform: scale(1.15);
-	transform-origin: center top;
+	background-size: cover !important;
+	background-position: center top !important;
+	background-repeat: no-repeat !important;
 }
 
 @media (max-width: 1024px) {
@@ -5139,11 +5136,6 @@ color: transparent;
 		--padding-top: 24px;
 		--padding-bottom: 36px;
 	}
-	.elementor-872 .elementor-element.elementor-element-qs34fc5 {
-		top: 36px;
-		transform: scale(1.12);
-		transform-origin: center top;
-	}
 }
 
 @media (max-width: 767px) {
@@ -5167,10 +5159,5 @@ color: transparent;
 		--margin-top: 0px;
 		--padding-top: 20px;
 		--padding-bottom: 32px;
-	}
-	.elementor-872 .elementor-element.elementor-element-qs34fc5 {
-		top: 28px;
-		transform: scale(1.1);
-		transform-origin: center top;
 	}
 }
