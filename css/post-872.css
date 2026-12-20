@@ -5091,6 +5091,19 @@ color: transparent;
 	height: 100dvh !important;
 }
 
+.elementor-872 .elementor-element.elementor-element-15439cc,
+.elementor-872 .elementor-element.elementor-element-15439cc:not(.elementor-motion-effects-element-type-background),
+.elementor-872 .elementor-element.elementor-element-15439cc > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+	background-image: none !important;
+	--min-height: auto;
+	--padding-top: 40px;
+	--padding-bottom: 40px;
+}
+
+.elementor-872 .elementor-element.elementor-element-15439cc::before {
+	display: none !important;
+}
+
 .elementor-872 .elementor-element.elementor-element-d64f73c {
 	--padding-top: 24px;
 	--padding-bottom: 24px;
@@ -5124,6 +5137,11 @@ color: transparent;
 }
 
 @media (max-width: 1024px) {
+	.elementor-872 .elementor-element.elementor-element-15439cc {
+		--min-height: auto;
+		--padding-top: 32px;
+		--padding-bottom: 32px;
+	}
 	.elementor-872 .elementor-element.elementor-element-d64f73c {
 		--padding-top: 20px;
 		--padding-bottom: 20px;
@@ -5148,6 +5166,12 @@ color: transparent;
 }
 
 @media (max-width: 767px) {
+	.elementor-872 .elementor-element.elementor-element-15439cc {
+		--min-height: auto;
+		--padding-top: 28px;
+		--padding-bottom: 28px;
+		--justify-content: center;
+	}
 	.elementor-872 .elementor-element.elementor-element-d64f73c {
 		--padding-top: 16px;
 		--padding-bottom: 16px;
