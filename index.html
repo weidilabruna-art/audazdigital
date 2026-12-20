@@ -2153,7 +2153,8 @@ document.addEventListener("DOMContentLoaded", () => {
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-903509b elementor-widget elementor-widget-heading" data-id="903509b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">CADASTRE-SE PARA SABER MAIS </h2>				</div>
+					<img src="images/sessao-implementacao-logo.png" alt="Sessão de Implementação" style="display:block;max-width:260px;width:100%;height:auto;margin:0 auto 14px auto;">
+					<h2 class="elementor-heading-title elementor-size-default">Preencha seus dados abaixo</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-eb90af6 elementor-button-align-stretch elementor-widget elementor-widget-form" data-id="eb90af6" data-element_type="widget" data-e-type="widget" data-settings="{" step_next_label":"next","step_previous_label":"previous","button_width":"100","step_type":"number_text","step_icon_shape":"circle"}"="" data-widget_type="form.default">
 				<div class="elementor-widget-container">
@@ -2166,17 +2167,32 @@ document.addEventListener("DOMContentLoaded", () => {
 			
 			<div class="elementor-form-fields-wrapper elementor-labels-above">
 								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-100 elementor-field-required">
-													<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Digite seu nome" required="required">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-insta elementor-col-100 elementor-field-required">
-													<input size="1" type="text" name="form_fields[insta]" id="form-field-insta" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Digite seu instagram" required="required">
-											</div>
-								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-100 elementor-field-required">
-													<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Digite seu Email" required="required">
+													<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Nome completo" required="required">
 											</div>
 								<div class="elementor-field-type-tel elementor-field-group elementor-column elementor-field-group-telefone elementor-col-100 elementor-field-required">
-					<span class="ccfef-editor-intl-input" data-id="form-field-telefone" data-field-id="41174c7" data-default-country="br" data-include-countries="" data-exclude-countries="" data-dial-code-visibility="show" data-strict-mode="no" style="display: none;"></span>		<input size="1" type="tel" name="form_fields[telefone]" id="form-field-telefone" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Digite seu Whatsapp com o DDD" required="required" pattern="[0-9()#&amp;+*-=.]+" title="Only numbers and phone characters (#, -, *, etc) are accepted.">
+					<span class="ccfef-editor-intl-input" data-id="form-field-telefone" data-field-id="41174c7" data-default-country="br" data-include-countries="" data-exclude-countries="" data-dial-code-visibility="show" data-strict-mode="no" style="display: none;"></span>		<input size="1" type="tel" name="form_fields[telefone]" id="form-field-telefone" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="WhatsApp (DDD + Número)" required="required" pattern="[0-9()#&amp;+*-=.]+" title="Only numbers and phone characters (#, -, *, etc) are accepted.">
 
+						</div>
+								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-insta elementor-col-100 elementor-field-required">
+													<input size="1" type="text" name="form_fields[insta]" id="form-field-insta" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Seu @ no Instagram" required="required">
+											</div>
+								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-100 elementor-field-required">
+													<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Seu melhor e-mail" required="required">
+											</div>
+								<div class="elementor-field-type-select elementor-field-group elementor-column elementor-field-group-faturamento elementor-col-100 elementor-field-required">
+							<div class="elementor-field elementor-select-wrapper remove-before">
+			<div class="select-caret-down-wrapper">
+				<svg aria-hidden="true" class="e-font-icon-svg e-eicon-caret-down" viewBox="0 0 571.4 571.4" xmlns="http://www.w3.org/2000/svg"><path d="M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z"></path></svg>			</div>
+			<select name="form_fields[faturamento]" id="form-field-faturamento" class="elementor-field-textual elementor-size-sm" required="required">
+									<option value="">Qual sua média de faturamento mensal?</option>
+									<option value="Até R$ 5 Mil">Até R$ 5 Mil</option>
+									<option value="De R$ 5 a R$ 10 Mil">De R$ 5 a R$ 10 Mil</option>
+									<option value="De R$ 10 a R$ 20 Mil">De R$ 10 a R$ 20 Mil</option>
+									<option value="De R$ 20 a R$ 50 Mil">De R$ 20 a R$ 50 Mil</option>
+									<option value="De R$ 50 a R$ 100 Mil">De R$ 50 a R$ 100 Mil</option>
+									<option value="Acima de R$ 100 Mil">Acima de R$ 100 Mil</option>
+							</select>
+		</div>
 						</div>
 								<div class="elementor-field-type-hidden elementor-field-group elementor-column elementor-field-group-utm_source elementor-col-100">
 													<input size="1" type="hidden" name="form_fields[utm_source]" id="form-field-utm_source" class="elementor-field elementor-size-sm  elementor-field-textual">
@@ -2209,9 +2225,7 @@ document.addEventListener("DOMContentLoaded", () => {
 					<script>
 (function () {
 
-    const DOWNSELL_URL = '';
-
-    document.addEventListener('submit', function (event) {
+    document.addEventListener('submit', async function (event) {
 
         const form = event.target;
 
@@ -2222,20 +2236,49 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
-        const campoRecursos = form.querySelector(
-            'select[name="form_fields[recursos]"]'
-        );
+        event.preventDefault();
+        event.stopImmediatePropagation();
 
-        if (!campoRecursos) {
-            return;
-        }
+        const btn = form.querySelector('button[type="submit"]');
+        const btnText = btn ? btn.querySelector('.elementor-button-text') : null;
+        const originalText = btnText ? btnText.textContent : 'Enviar';
+        if (btn) btn.disabled = true;
+        if (btnText) btnText.textContent = 'Enviando...';
 
-        if (campoRecursos.value === 'nao') {
+        const params = new URLSearchParams(window.location.search);
+        const payload = {
+            nome: (form.querySelector('[name="form_fields[name]"]')?.value || '').trim(),
+            whatsapp: (form.querySelector('[name="form_fields[telefone]"]')?.value || '').trim(),
+            instagram: (form.querySelector('[name="form_fields[insta]"]')?.value || '').trim(),
+            email: (form.querySelector('[name="form_fields[email]"]')?.value || '').trim(),
+            faturamento: (form.querySelector('[name="form_fields[faturamento]"]')?.value || '').trim(),
+            origem: params.get('utm_source') || 'Direto',
+            utm_source: params.get('utm_source') || '',
+            utm_medium: params.get('utm_medium') || '',
+            utm_campaign: params.get('utm_campaign') || '',
+            utm_content: params.get('utm_content') || '',
+        };
 
-            event.preventDefault();
-            event.stopImmediatePropagation();
-
-            window.location.assign(DOWNSELL_URL);
+        try {
+            const res = await fetch('/api/leads', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok) {
+                throw new Error(data.erro || 'Erro ao enviar aplicação.');
+            }
+            form.reset();
+            if (btnText) btnText.textContent = 'Aplicação enviada!';
+            setTimeout(() => {
+                if (btnText) btnText.textContent = originalText;
+                if (btn) btn.disabled = false;
+            }, 4000);
+        } catch (err) {
+            alert(err.message || 'Não foi possível enviar. Tente novamente.');
+            if (btnText) btnText.textContent = originalText;
+            if (btn) btn.disabled = false;
         }
 
     }, true);
