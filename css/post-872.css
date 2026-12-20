@@ -5109,7 +5109,7 @@ color: transparent;
 	--margin-top: 0px;
 	--padding-top: 28px;
 	--padding-bottom: 40px;
-	background-size: cover !important;
+	background-size: 90% auto !important;
 	background-position: center top !important;
 	background-repeat: no-repeat !important;
 }
@@ -5135,6 +5135,7 @@ color: transparent;
 		--margin-top: 0px;
 		--padding-top: 24px;
 		--padding-bottom: 36px;
+		background-size: 95% auto !important;
 	}
 }
 
@@ -5159,5 +5160,6 @@ color: transparent;
 		--margin-top: 0px;
 		--padding-top: 20px;
 		--padding-bottom: 32px;
+		background-size: 100% auto !important;
 	}
 }
