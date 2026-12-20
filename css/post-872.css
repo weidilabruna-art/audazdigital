@@ -5160,20 +5160,4 @@ color: transparent;
 		--padding-top: 20px;
 		--padding-bottom: 32px;
 	}
-	.elementor-872 .elementor-element.elementor-element-34fc501 .premium-stack-role {
-		width: 100%;
-		max-width: 100%;
-		box-sizing: border-box;
-	}
-	.elementor-872 .elementor-element.elementor-element-34fc501 .premium-role-item {
-		padding: 10px 10px;
-		gap: 6px;
-		box-sizing: border-box;
-		max-width: 100%;
-	}
-	.elementor-872 .elementor-element.elementor-element-34fc501 .premium-role-text {
-		font-size: 11px;
-		line-height: 1.2;
-		word-break: break-word;
-	}
 }
