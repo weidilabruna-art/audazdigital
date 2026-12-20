@@ -5082,6 +5082,15 @@ color: transparent;
 .elementor-872 img[src*="logo-audax"]{height:auto;}
 
 /* Vertical spacing optimization between sections (desktop & mobile) */
+.premium-preloader {
+	position: fixed !important;
+	inset: 0 !important;
+	width: 100% !important;
+	height: 100% !important;
+	min-height: 100vh !important;
+	height: 100dvh !important;
+}
+
 .elementor-872 .elementor-element.elementor-element-d64f73c {
 	--padding-top: 24px;
 	--padding-bottom: 24px;
