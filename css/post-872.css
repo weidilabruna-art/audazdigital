@@ -4883,11 +4883,6 @@ pointer-events: none;
     height: calc(100% - 2px);
     z-index: 0;
     border: 1px solid #303030;
-
-    background-image: url("../images/equipe-copiar2.webp");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
 }
 
 .html-brilho{
