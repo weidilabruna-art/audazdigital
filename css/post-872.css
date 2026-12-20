@@ -5109,7 +5109,7 @@ color: transparent;
 	--margin-top: 0px;
 	--padding-top: 28px;
 	--padding-bottom: 40px;
-	background-size: 90% auto !important;
+	background-size: cover !important;
 	background-position: center top !important;
 	background-repeat: no-repeat !important;
 }
@@ -5135,7 +5135,6 @@ color: transparent;
 		--margin-top: 0px;
 		--padding-top: 24px;
 		--padding-bottom: 36px;
-		background-size: 95% auto !important;
 	}
 }
 
@@ -5160,6 +5159,21 @@ color: transparent;
 		--margin-top: 0px;
 		--padding-top: 20px;
 		--padding-bottom: 32px;
-		background-size: 100% auto !important;
+	}
+	.elementor-872 .elementor-element.elementor-element-34fc501 .premium-stack-role {
+		width: 100%;
+		max-width: 100%;
+		box-sizing: border-box;
+	}
+	.elementor-872 .elementor-element.elementor-element-34fc501 .premium-role-item {
+		padding: 10px 10px;
+		gap: 6px;
+		box-sizing: border-box;
+		max-width: 100%;
+	}
+	.elementor-872 .elementor-element.elementor-element-34fc501 .premium-role-text {
+		font-size: 11px;
+		line-height: 1.2;
+		word-break: break-word;
 	}
 }
